@@ -1,0 +1,14 @@
+@use "variables";
+@use "layout";
+
+body{
+    margin: 0;
+    font-family: variables.$font-main;
+    background-color:variables.$color-background;
+    color:variables.$color-text;
+}
+
+h1,h2,h3{
+    font-family:variables.$font-heading;
+    color:variables.$color-secondary;
+}

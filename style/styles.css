@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: poppins, sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+}
+
+h1, h2, h3 {
+  font-family: Playfair Display, serif;
+  color: #e67e22;
+}/*# sourceMappingURL=styles.css.map */

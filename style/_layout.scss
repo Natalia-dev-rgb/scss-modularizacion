@@ -1,0 +1,16 @@
+@use 'variables' as vars;
+
+//mixin para centrar conmtenido con flexbox
+@mixin flex-center ($direction: row) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: $direction;
+}
+
+.container {
+  @include flex-center();
+  max-width: 1200px;
+  margin: 0 auto;
+  padding:16px;
+}
